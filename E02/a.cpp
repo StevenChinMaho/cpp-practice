@@ -12,6 +12,10 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    string s;
+    cin >> s;
+    string rs(s.rbegin(), s.rend());
+    cout << ((s == rs) ? "yes\n" : "no\n");
 
     return 0;
 }

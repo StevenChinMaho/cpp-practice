@@ -12,6 +12,9 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    int a;
+    cin >> a;
+    cout << bitset<8>(a) << "\n";
 
     return 0;
 }

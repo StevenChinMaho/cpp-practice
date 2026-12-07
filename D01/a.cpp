@@ -12,6 +12,9 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    int a;
+    cin >> a;
+    printf("%x %X %o\n", a, a, a); 
 
     return 0;
 }

@@ -13,6 +13,11 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    string a, b;
+    int an, bn;
+    cin >> a >> an;
+    cin >> b >> bn;
+    cout << stoi(a, nullptr, an) << " " << stoi(b, nullptr, bn) << "\n"; 
 
     return 0;
 }

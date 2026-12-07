@@ -12,6 +12,14 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    string s, t;
+    cin >> s >> t;
+    size_t p = s.find(t);
+    while (p != string::npos) {
+        cout << p << " ";
+        p = s.find(t, p + 1);
+    }
+    cout << "\n";
 
     return 0;
 }

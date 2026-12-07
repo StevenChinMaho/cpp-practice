@@ -12,6 +12,11 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    string s;
+    getline(cin, s);
+
+    size_t L = s.find_first_not_of(' '), R = s.find_last_not_of(' ');
+    cout << ((L == string::npos) ? "" : s.substr(L, R + 1)) << "\n";
 
     return 0;
 }

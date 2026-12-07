@@ -13,6 +13,19 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    string s;
+    cin >> s;
+
+    int cnt[26] = {};
+
+    for (char c : s) {
+        if (isalpha(c)) cnt[tolower(c) - 'a']++;
+    }
+    for (int i = 0; i < 26; i++)
+    {
+        if (cnt[i]) cout << (char)(i + 'a') << " " << cnt[i] << "\n";
+    }
+
 
     return 0;
 }

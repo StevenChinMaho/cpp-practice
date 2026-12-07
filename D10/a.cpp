@@ -12,6 +12,17 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    const string D = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+    int a, n;
+    string s;
+    cin >> a >> n;
+    while (a > 0) {
+        s += D[a % n];
+        a /= n;
+    }
+    reverse(s.begin(), s.end());
+    
+    cout << s << "\n";
 
     return 0;
 }

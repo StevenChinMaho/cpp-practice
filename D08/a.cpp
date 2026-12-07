@@ -12,6 +12,11 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    int a;
+    cin >> a;
+    string s = bitset<32>(a).to_string();
+    size_t p = s.find('1');
+    cout << ((p == string::npos) ? "0" : s.substr(p)) << "\n";
 
     return 0;
 }

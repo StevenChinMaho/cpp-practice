@@ -12,6 +12,19 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    string s;
+    string tok = "cat";
+    string rep = "dog";
+    getline(cin, s);
+    size_t p = 0;
+
+    while (true) {
+        p = s.find(tok, p);
+        if (p == string::npos) break;
+        s.replace(p, tok.length(), rep);
+        p += tok.length();
+    }
+    cout << s << "\n";
 
     return 0;
 }
