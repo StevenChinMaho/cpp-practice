@@ -12,6 +12,9 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    int a;
+    cin >> a;
+    cout << setfill('0') << setw(5) << a << "|" << setw(6) << setfill(' ') << left << a << "|\n"; 
 
     return 0;
 }

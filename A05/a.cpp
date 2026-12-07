@@ -15,6 +15,15 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    int n;
+    cin >> n;
+    cin.ignore();
 
-    return 0;
+    while (n--) {
+        string s;
+        
+        getline(cin, s);
+        cout << s.size() << "\n";
+    }
 }
+

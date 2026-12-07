@@ -13,6 +13,10 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    char a; 
+    cin >> a;
+    printf("%c %d\n", a, a);
+    printf("%c\n", 66);
 
     return 0;
 }

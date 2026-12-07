@@ -12,6 +12,11 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
-
-    return 0;
+    string line;
+    int sum = 0;
+    while (getline(cin, line, ',')) {
+        sum += stoi(line);
+    }
+    cout << sum << "\n";
 }
+

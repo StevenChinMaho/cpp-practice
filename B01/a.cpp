@@ -12,6 +12,7 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    printf("%d %lld %u\n", -5, 10000000000ll, 4000000000u);
 
     return 0;
 }

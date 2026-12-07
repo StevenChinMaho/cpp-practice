@@ -12,6 +12,20 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    string line;
+    cin >> line;
+    stringstream ss(line);
+    
+    int time = 0;
+    string tok;
+    getline(ss, tok, ':');
+    time += stoi(tok) * 3600;
+    getline(ss, tok, ':');
+    time += stoi(tok) * 60;
+    getline(ss, tok, ':');
+    time += stoi(tok);
+
+    cout << time << "\n";
 
     return 0;
 }

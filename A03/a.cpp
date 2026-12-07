@@ -11,10 +11,18 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
+int main()
+{
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    long long a, b;
+
+    while(true) {
+        cin >> a >> b;
+        if (a == 0 && b == 0) return 0;
+        cout << a * b << "\n";
+    }
 
     return 0;
 }

@@ -14,6 +14,13 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    int R, C;
+    cin >> R >> C;
+    vector<string> v(R);
+    for( string &s : v ) cin >> s;
+    int sum = 0;
+    for( string &s : v) for (char c : s) if (c == '#') sum++;
+    cout << sum << "\n";
 
     return 0;
 }

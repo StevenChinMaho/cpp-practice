@@ -12,6 +12,11 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    int a;
+    cin >> a;
+
+    printf("%5d|%-5d|%05d|\n", a, a, a);
+
 
     return 0;
 }

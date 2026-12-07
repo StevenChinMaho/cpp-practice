@@ -12,6 +12,10 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    char buf[1005];
+    
+    scanf("%s", buf);
+    printf("%10s|%-10s|%.2s|\n", buf, buf, buf);
 
     return 0;
 }

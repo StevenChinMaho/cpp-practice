@@ -12,6 +12,9 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    double d;
+    scanf("%lf", &d);
+    printf("%.2f\n", d);
 
     return 0;
 }

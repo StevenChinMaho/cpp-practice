@@ -12,6 +12,10 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    char s[100];
+
+    scanf(" %[^\n]", s);
+    printf("%s\n", s);
 
     return 0;
 }
