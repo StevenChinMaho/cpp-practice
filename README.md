@@ -43,7 +43,7 @@ g++ -std=c++14 -pedantic-errors -O2 -Wall -Wextra -o a a.cpp && ./a < in.txt
 | B11 | scanf 用 %*d 跳過中間那個數。 |
 | B12 | printf 印 std::string。 |
 | B13 | cout 版本的對齊：寬 5 補零，以及靠左寬 6。 |
-| C01 | 四捨五入到小數 2 位（兩種寫法）。 |
+| C01 | 四捨五入到小數 2 位：先用 printf 寫一次，再刪掉改用 cout 寫一次（不要同時留著）。 |
 | C02 | 無條件捨去到小數 2 位。 |
 | C03 | double 轉 int：向零截斷 vs 往下取整。 |
 | C04 | 四捨五入到整數。 |
