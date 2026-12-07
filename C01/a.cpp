@@ -10,9 +10,13 @@
 using namespace std;
 
 int main() {
-    ios::sync_with_stdio(false);
+//    ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    double d;
+    scanf("%lf", &d);
+    printf("%.2f\n", d);
+    cout << fixed << setprecision(2) << d << "\n";
 
     return 0;
 }

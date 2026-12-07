@@ -12,6 +12,9 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    double a, b;
+    cin >> a >> b;
+    cout << setprecision(3) << a << " " << b << "\n";
 
     return 0;
 }

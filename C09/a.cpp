@@ -12,6 +12,8 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    double a = 0.1 + 0.2, b = 0.3;
+    cout << ((fabs(a - b) < 1e-9) ? "equal" : "not equal") << "\n";
 
     return 0;
 }

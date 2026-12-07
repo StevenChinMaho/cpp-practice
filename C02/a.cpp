@@ -12,6 +12,10 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    double a;
+    cin >> a;
+    double y = floor(3.14 * 100) / 100;
+    cout << y << "\n";
 
     return 0;
 }

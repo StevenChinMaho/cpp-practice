@@ -12,6 +12,9 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    double a;
+    cin >> a;
+    cout << (int)a << " " << (int)floor(a) << "\n";
 
     return 0;
 }

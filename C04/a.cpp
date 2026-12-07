@@ -12,6 +12,9 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    double a, b;
+    cin >> a >> b;
+    printf("%.0f %.0f\n", round(a), round(b));
 
     return 0;
 }
