@@ -13,6 +13,14 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    map<string, int> mp;
+    string k;
+    while (cin >> k) {
+        mp[k]++;
+    }
+    for (pair<string, int> p : mp) {
+        cout << p.first << " " << p.second << "\n";
+    }
 
     return 0;
 }

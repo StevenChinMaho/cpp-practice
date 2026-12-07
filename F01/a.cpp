@@ -13,6 +13,13 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    int r, c;
+    cin >> r >> c;
+    vector<vector<int>> v(r, vector<int>(c, 0));
+    for (vector<int> &row : v) { 
+        for (int &c : row) cout << c <<  " ";
+        cout << "\n";
+    }
 
     return 0;
 }
