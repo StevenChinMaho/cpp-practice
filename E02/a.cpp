@@ -1,0 +1,15 @@
+// E02  E. 字串處理
+// 題目：判斷回文。
+// 預期輸出：
+//   yes
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+
+    return 0;
+}

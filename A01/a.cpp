@@ -1,0 +1,16 @@
+// A01  A. 輸入讀法
+// 題目：讀到 EOF：每行兩個整數，輸出相加的結果。
+// 預期輸出：
+//   3
+//   7
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+
+    return 0;
+}

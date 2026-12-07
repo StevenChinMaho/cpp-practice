@@ -1,0 +1,15 @@
+// C02  C. 小數、截斷、四捨五入
+// 題目：無條件捨去到小數 2 位。
+// 預期輸出：
+//   3.14
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+
+    return 0;
+}

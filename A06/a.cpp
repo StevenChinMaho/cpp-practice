@@ -1,0 +1,17 @@
+// A06  A. 輸入讀法
+// 題目：每行有數量不定的整數，輸出每行的總和。
+// 預期輸出：
+//   6
+//   10
+//   9
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+
+    return 0;
+}

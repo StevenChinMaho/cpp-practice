@@ -1,0 +1,15 @@
+// B08  B. printf 格式碼
+// 題目：字串寬度、靠左、只取前 2 個字。
+// 預期輸出：
+//          abc|abc       |ab|
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+
+    return 0;
+}

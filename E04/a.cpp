@@ -1,0 +1,15 @@
+// E04  E. 字串處理
+// 題目：找出子字串所有出現的位置。
+// 預期輸出：
+//   0 2
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+
+    return 0;
+}
