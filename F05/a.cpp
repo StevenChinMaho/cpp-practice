@@ -12,6 +12,13 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    set<int> s;
+    int in;
+    while (cin >> in) {
+        s.insert(in);
+    }
+    for (const int &i : s) cout << i << " ";
+    cout << "\n";
 
     return 0;
 }
