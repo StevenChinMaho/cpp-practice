@@ -1,5 +1,7 @@
 // B12  B. printf 格式碼
 // 題目：printf 印 std::string。
+// 範例輸入：
+//   hello
 // 預期輸出：
 //   hello
 

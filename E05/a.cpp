@@ -1,5 +1,7 @@
 // E05  E. 字串處理
 // 題目：把所有 cat 換成 dog。
+// 範例輸入：
+//   cat catalog
 // 預期輸出：
 //   dog dogalog
 

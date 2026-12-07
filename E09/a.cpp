@@ -1,5 +1,7 @@
 // E09  E. 字串處理
 // 題目：substr、erase、insert、back、pop_back。
+// 範例輸入：
+//   abcdef
 // 預期輸出：
 //   cd / abef / aXbcdef
 
