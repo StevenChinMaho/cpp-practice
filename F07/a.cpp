@@ -38,7 +38,7 @@ int main() {
             int nx = x + dx[i];
             int ny = y + dy[i];
             if (nx >= 0 && nx < c && ny >= 0 && ny < r && maze[ny][nx] == '.' && route[ny][nx] == -1) {
-                q.push(make_pair(nx, ny));
+                q.push(make_pair(ny, nx));
                 route[ny][nx] = route[y][x] + 1;
             }
         }
